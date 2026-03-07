@@ -1,0 +1,65 @@
+.message-form-container {
+  max-width: 480px;
+  margin: 0 auto;
+  background: #202c33;
+  padding: 24px 20px;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+}
+
+.message-form-container h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.message-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.message-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+.message-form input,
+.message-form textarea {
+  margin-top: 4px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #2f3b43;
+  background: #111b21;
+  color: #e9edef;
+}
+
+.message-form button {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background: #25d366;
+  color: #111b21;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.message-status {
+  margin-top: 12px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.message-status.success {
+  background: #1f4333;
+  color: #dcf8c6;
+}
+
+.message-status.error {
+  background: #3b1f24;
+  color: #f15c6d;
+}
