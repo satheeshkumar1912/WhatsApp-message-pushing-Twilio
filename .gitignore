@@ -10,6 +10,10 @@ node_modules/
 backend/.env
 ui/.env
 
+backend/.env
+ui/.env
+.env
+
 # Build / output
 build/
 dist/
@@ -33,3 +37,4 @@ Thumbs.db
 coverage/
 .pnp
 .pnp.js
+
