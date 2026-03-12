@@ -10,9 +10,10 @@ node_modules/
 backend/.env
 ui/.env
 
-backend/.env
-ui/.env
+# Environment variables
 .env
+.env.local
+backend/.env
 
 # Build / output
 build/
